@@ -1,0 +1,14 @@
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/bin/Debug/net8.0/Dp2LoggingAdapter
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/bin/Debug/net8.0/Dp2LoggingAdapter.deps.json
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/bin/Debug/net8.0/Dp2LoggingAdapter.runtimeconfig.json
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/bin/Debug/net8.0/Dp2LoggingAdapter.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/bin/Debug/net8.0/Dp2LoggingAdapter.pdb
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/Dp2LoggingAdapter.GeneratedMSBuildEditorConfig.editorconfig
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/Dp2LoggingAdapter.AssemblyInfoInputs.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/Dp2LoggingAdapter.AssemblyInfo.cs
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/Dp2LoggingAdapter.csproj.CoreCompileInputs.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/Dp2LoggingAdapter.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/refint/Dp2LoggingAdapter.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/Dp2LoggingAdapter.pdb
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/Dp2LoggingAdapter.genruntimeconfig.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-2-udic_belohlav/src/Dp2LoggingAdapter/obj/Debug/net8.0/ref/Dp2LoggingAdapter.dll
